@@ -123,7 +123,7 @@ sources:
       - "Jonas Nick"
       - "Tim Ruffing"
     id: "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki"
-    type: "website"
+    type: "other"
     location: "Specification sections: Verification and Batch Verification"
     relationship: "other"
     note: >-
@@ -138,7 +138,7 @@ sources:
       - "Tim Ruffing"
       - "Elliott Jin"
     id: "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki"
-    type: "website"
+    type: "other"
     location: "Algorithms ApplyTweak, Sign, PartialSigVerifyInternal, PartialSigAgg, and Remarks on Negation of the Secret Key When Signing"
     relationship: "other"
     note: >-
