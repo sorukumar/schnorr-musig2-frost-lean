@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SchnorrMuSig2FROST.bip340_unrandomized_batch_forgery_witness",
+    "SchnorrMuSig2FROST.bip340_batch_exact_fp_closed_form",
+    "SchnorrMuSig2FROST.bip340_batch_zero_single_error_and_unique_max",
+    "SchnorrMuSig2FROST.short_randomizer_vs_vandermonde_tight_separation",
+    "SchnorrMuSig2FROST.bip327_tweak_semidirect_product_homomorphism",
+    "SchnorrMuSig2FROST.musig2_naive_rogue_key_cancellation_witness",
+    "SchnorrMuSig2FROST.frost_lagrange_signing_correctness",
+    "SchnorrMuSig2FROST.frost_quorum_rotation_secret_preservation",
+    "SchnorrMuSig2FROST.frost_cross_epoch_perfect_hiding"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

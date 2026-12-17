@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this formalization or paper, please cite it using the metadata below."
+title: "Exact Batch-Verification Soundness, Chained-Tweak Algebra, and Proactive Quorum-Rotation Invariants for BIP-340 Schnorr, MuSig2, and FROST (Lean 4 Formalization)"
+type: software
+version: "v1.0.0"
+date-released: 2026-12-16
+authors:
+  - family-names: Kumar
+    given-names: Saurabh
+    orcid: "https://orcid.org/0009-0004-7944-3492"
+repository-code: "https://github.com/sorukumar/schnorr-musig2-frost-lean"
+url: "https://sorukumar.com/"
+license: Apache-2.0
+abstract: >-
+  Sorry-free Lean 4 (v4.35.0 + Mathlib) formalization proving nine
+  unconditional algebraic, combinatorial, and information-theoretic theorems
+  for BIP-340 Schnorr batch verification, BIP-327 MuSig2 chained
+  deterministic-wallet tweaks (ePrint 2026/2128 algebraic core), and RFC 9591
+  FROST threshold signing and proactive quorum rotation: original closed-form
+  BIP-340 batch-soundness results (false-positive law
+  (1/r)(1 - (-1/(r-1))^(m-1)) over (ZMod r)^x independent of whether signature
+  1 is valid or invalid, zero single-error acceptance P(1) = 0, unique global
+  maximum P(2) = 1/(r-1), parity oscillation, and witness separation from
+  zero-inclusive ZMod r weights); a tight separation pairing BGR98 independent
+  short randomizers (<= 1/M, attained at m = 2) against Schwartz-Zippel
+  Vandermonde powers (<= (k-1)/M, attained via splitting polynomials);
+  formalizations of the folklore unrandomized batch forgery witness, BIP-327
+  chained-tweak semidirect product and MuSig2-to-BIP-340 equivalence, naive
+  MuSig2 rogue-key cancellation, and RFC 9591 FROST Lagrange signing; mixed
+  HJKY95/RFC 9591 arbitrary (t, n) -> (t', n') proactive quorum-rotation
+  invariance; and HJKY95 cross-epoch share-view secrecy with uniform fiber
+  cardinalities in aggregated-share and individual sub-share views (modeling
+  secret-share material only, excluding public keys, Feldman/VSS commitments,
+  and corrupted dealers' own polynomials).
+keywords:
+  - BIP-340
+  - BIP-327
+  - MuSig2
+  - FROST
+  - RFC 9591
+  - Schnorr Signatures
+  - Batch Verification
+  - Schwartz-Zippel Lemma
+  - Proactive Secret Sharing
+  - Quorum Rotation
+  - Lean 4
+  - Formal Verification
+  - Mathlib

@@ -1,0 +1,27 @@
+{
+  "title": "Exact Batch-Verification Soundness, Chained-Tweak Algebra, and Proactive Quorum-Rotation Invariants for BIP-340 Schnorr, MuSig2, and FROST (Lean 4 Formalization)",
+  "description": "Sorry-free Lean 4 (v4.35.0 + Mathlib) formalization proving nine unconditional algebraic, combinatorial, and information-theoretic theorems for BIP-340 Schnorr batch verification, BIP-327 MuSig2 chained tweaks (ePrint 2026/2128 algebraic core), and RFC 9591 FROST threshold signing and proactive quorum rotation (scoping out computational AGM+ROM game-hopping reductions under AOMDL; Theorem 9 models secret-share views only, excluding public keys, Feldman/VSS commitments, and corrupted dealers' own polynomials). Covers: (1) folklore unrandomized BIP-340 batch forgery witness with distinct nonzero defects D_1 = +G_0 and D_2 = -G_0 accepted unconditionally; (2) original closed-form BIP-340 false-positive law P_BIP340(m) = (1/r)(1 - (-1/(r-1))^(m-1)) over ((ZMod r)^x)^(k-1), independent of whether signature 1 is valid or invalid; (3) original corollaries P(1) = 0, unique global maximum P(2) = 1/(r-1), parity oscillation around 1/r, and witness separation from zero-inclusive ZMod r weights; (4) tight separation pairing BGR98 independent short randomizers (<= 1/M, attained at m = 2) against Schwartz-Zippel Vandermonde powers (<= (k-1)/M via Mathlib Schwartz-Zippel, attained via splitting polynomial whenever k-1 <= M); (5) BIP-327 chained-tweak semidirect product Z^x ><| ZMod r and MuSig2-to-BIP-340 verification equivalence; (6) naive MuSig2 rogue-key cancellation witness; (7) RFC 9591 FROST Lagrange interpolation, moment identities, and threshold signing correctness; (8) arbitrary (t, n) -> (t', n') proactive quorum rotation preserving group secret x, public key Y, Feldman zero-commitment sum, and direct epoch-2 FROST signature verification; and (9) HJKY95 cross-epoch share-view secrecy (boundary uniqueness, uniform fiber cardinality r^((t-1-|A|)+(t'-1-|B|)) in the aggregated share view (f|_A, g|_B), and uniform fiber cardinality r^((t-1-|A|)+t*(t'-1-|B|)) with ratio 1/r in the individual sub-share view (f|_A, (g_i|_B)_{i in S}), modeling secret-share material only).",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Kumar, Saurabh",
+      "orcid": "0009-0004-7944-3492"
+    }
+  ],
+  "keywords": [
+    "BIP-340",
+    "BIP-327",
+    "MuSig2",
+    "FROST",
+    "RFC 9591",
+    "Schnorr Signatures",
+    "Batch Verification",
+    "Schwartz-Zippel Lemma",
+    "Proactive Secret Sharing",
+    "Quorum Rotation",
+    "Lean 4",
+    "Formal Verification",
+    "Mathlib"
+  ]
+}
