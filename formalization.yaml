@@ -91,32 +91,6 @@ project:
   license: "Apache-2.0"
 
 sources:
-  - title: "Exact Batch-Verification Soundness, Chained-Tweak Algebra, and Proactive Quorum-Rotation Invariants for BIP-340 Schnorr, MuSig2, and FROST (original formal statements and proofs)"
-    authors:
-      - "Saurabh Kumar"
-    type: "original-proof"
-    relationship: "other"
-    note: >-
-      Author ORCID: 0009-0004-7944-3492 (GitHub: sorukumar). Original formal
-      statements and machine-checked proofs in this repository. First
-      presentation of: (i) the closed-form BIP-340 false-positive law
-      P_BIP340(m) = (1/r) * (1 - (-1/(r - 1))^(m - 1)) over (ZMod r)^x and its
-      invariance across delta_0 = 0 vs delta_0 != 0 (Theorem 2, applying the
-      classical unit-sum count N_n(c) to BIP-340); (ii) the resulting
-      corollaries P_BIP340(1) = 0, unique global maximum at m = 2, parity
-      oscillation around 1/r, and separation from zero-inclusive ZMod r weights
-      (Theorem 3); and (iii) the tightness pairing in Theorem 4 matching
-      BGR98's independent short-randomizer bound and Schwartz-Zippel's
-      Vandermonde bound with explicit attainment witnesses (m = 2 and the
-      splitting polynomial prod_{s in T}(X - s)). Theorems 1, 4(i), and 9
-      restate known results (folklore unrandomized-batch cancellation, BGR98
-      small-exponents batching, and HJKY95 cross-epoch share-view secrecy) in
-      concrete, tight form; Theorem 8 pairs HJKY95 resharing with direct
-      epoch-2 RFC 9591 FROST verification invariance. In Theorem 9, only
-      secret-share views ((f|_A, g|_B) and (f|_A, (g_i|_B)_{i in S})) are
-      modeled, excluding Y = x * G_0, Feldman/VSS commitments, and corrupted
-      dealers' own polynomials g_a.
-    author_endorsement: "participated"
   - title: "BIP 340: Schnorr Signatures for secp256k1"
     authors:
       - "Pieter Wuille"
@@ -125,7 +99,7 @@ sources:
     id: "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki"
     type: "other"
     location: "Specification sections: Verification and Batch Verification"
-    relationship: "other"
+    relationship: "adapts"
     note: >-
       Deployed Bitcoin Schnorr specification defining individual verification
       s * G = R + e * P and randomized batch verification with a_1 = 1 and
@@ -140,7 +114,7 @@ sources:
     id: "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki"
     type: "other"
     location: "Algorithms ApplyTweak, Sign, PartialSigVerifyInternal, PartialSigAgg, and Remarks on Negation of the Secret Key When Signing"
-    relationship: "other"
+    relationship: "formalizes"
     note: >-
       Deployed MuSig2 specification whose chained plain/x-only tweaking loop
       (gacc, tacc), partial-signature verification equation, and aggregate
@@ -158,7 +132,7 @@ sources:
     id: "https://eprint.iacr.org/2026/2128"
     type: "paper"
     location: "IACR Cryptology ePrint Archive, Paper 2026/2128 (2026); deterministic-wallet rerandomization / tweak algebraic core"
-    relationship: "other"
+    relationship: "formalizes"
     note: >-
       Theorem 5 formalizes the algebraic core of chained deterministic wallet
       tweaks (semidirect product Z^x ><| ZMod r) and joint single-signer
@@ -175,7 +149,7 @@ sources:
     id: "doi:10.17487/RFC9591"
     type: "paper"
     location: "IRTF RFC 9591 (June 2024), Section 4.2 (derive_interpolating_value) and Sections 5.2-5.3 (sign, aggregate, verify_signature_share)"
-    relationship: "other"
+    relationship: "formalizes"
     note: >-
       Standard FROST specification whose Lagrange interpolation coefficients,
       binding-factor partial signatures, share verification, and signature
